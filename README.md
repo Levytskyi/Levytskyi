@@ -1,4 +1,13 @@
-## Hi there 👋
+### Mykhailo Levytskyi
+**QA Automation Engineer (Java)** — UI & REST API Test Automation.
+
+- **UI Automation:** Selenide · Selenium WebDriver · Page Object Model (POM)
+- **API Automation:** REST Assured · Jackson (DTO / JSON)
+- **Frameworks & BDD:** TestNG · JUnit · Cucumber (Gherkin)
+- **Reporting & TMS:** Allure Report · TestRail API
+- **Core & Tools:** Java (17 / 21) · Maven · Git · GitHub · IntelliJ IDEA
+
+📫 [LinkedIn](https://www.linkedin.com/in/mykhailo-levytskyi) · 📊 [Live Allure Report Demo](https://levytskyi.github.io/ispot-automation-framework/allure-report/)
 
 <!--
 **Levytskyi/Levytskyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
